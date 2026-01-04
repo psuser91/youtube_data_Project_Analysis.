@@ -17,6 +17,7 @@ This project focuses on analyzing YouTube video and channel data using Microsoft
 ## 📁 Project Files
 - youtube_data_650_Dashboard.xlsx
 - project_summary.txt
+- Dashboard.png
 
 ## Skills Demonstrated
 Excel, Data Analysis, Dashboarding, Business Insights
