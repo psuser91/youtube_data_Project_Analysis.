@@ -1,0 +1,20 @@
+Project Title: YouTube Data Analysis Dashboard (Excel)
+
+Project Description:
+This project analyzes YouTube channel and video performance data using Microsoft Excel. The goal is to understand audience engagement and content performance through an interactive dashboard.
+
+Tools Used:
+- Microsoft Excel
+- Pivot Tables
+- Charts & Dashboard
+
+Key Analysis Performed:
+- Video-wise views, likes, and comments analysis
+- Engagement performance comparison
+- KPI-based dashboard creation
+- Trend analysis using charts
+
+Outcome:
+This project demonstrates strong Excel data analysis and dashboard skills, suitable for Data Analyst and Business Analyst entry-level roles.
+Project Title: YouTube Data Analysis Dashboard (Excel)
+
